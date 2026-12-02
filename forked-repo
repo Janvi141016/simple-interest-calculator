@@ -1,1 +1,7 @@
+Command:
+curl.exe -L https://api.github.com/repos/Janvi141016/mcino-Introduction-to-Git-and-GitHub
 
+Output:
+full_name                                        fork parent                                                           
+---------                                        ---- ------                                                           
+Janvi141016/mcino-Introduction-to-Git-and-GitHub True ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
